@@ -31,7 +31,7 @@ profiles:
     url: https://scholar.google.com/citations?user=wDZa8XcAAAAJ&hl=en
 ---
 
-I am a direct-entry Ph.D. student in Computer Science at the University of California, Santa Barbara (UCSB), advised by [Prof. Xifeng Yan](https://sites.cs.ucsb.edu/~xyan/). I am currently interning at Tencent Cloud WorkBuddy on post-training, reinforcement learning, and RSI, and I plan to master out with a master's degree in July 2027. My research focuses on **LLM efficiency, model architecture, speculative decoding, sparse and long-context attention, and autonomous agents**.
+I am a direct-entry Ph.D. student in Computer Science at the University of California, Santa Barbara (UCSB), advised by [Prof. Xifeng Yan](https://sites.cs.ucsb.edu/~xyan/). At Tencent Cloud WorkBuddy, I worked on post-training, reinforcement learning, and RSI. I expect to complete my M.S. in Computer Science in March 2027. My research focuses on **LLM efficiency, model architecture, speculative decoding, sparse and long-context attention, and autonomous agents**.
 
 I aim to connect high-level agentic capabilities with low-level algorithmic innovations, treating model architecture and agent frameworks as complementary paths toward scalable, capable AI.
 
@@ -93,7 +93,7 @@ Co-developed a prompt-based state-abstraction framework for multi-agent cooperat
 # Internship Experience
 
 ## Tencent Cloud WorkBuddy
-**Large Language Model Agent Research Intern**; September 2026 - Present
+**Large Language Model Agent Research Intern**; September 2026 - October 2026
 
 - Trained large language model agents from experience data and conducted research on RSI.
 
